@@ -1,20 +1,24 @@
-# Flutter
-mobile/.dart_tool/
-mobile/build/
-mobile/.flutter-plugins
-mobile/.flutter-plugins-dependencies
+# Backend (repo se hat
+backend/
 
-# NestJS
-backend/node_modules/
-backend/dist/
+# Flutter
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# Node
+**/node_modules/
+**/dist/
 
 # Secrets
-*.env
-*.env.local
+.env
+.env.*
+!.env.example
 
 # Local database files
-database/*.sqlite
-database/*.db
+**/database/*.sqlite
+**/database/*.db
 
 # OS / editor
 .DS_Store
