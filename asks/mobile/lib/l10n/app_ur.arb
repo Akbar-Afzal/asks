@@ -1,0 +1,18 @@
+{
+  "appName": "اے ایس کے ایس",
+  "registerShop": "اپنی دکان رجسٹر کریں",
+  "shopName": "دکان کا نام",
+  "ownerName": "مالک کا نام",
+  "phone": "فون نمبر",
+  "setPin": "4 ہندسوں کا پن سیٹ کریں",
+  "confirmPin": "پن کی تصدیق کریں",
+  "language": "زبان",
+  "register": "رجسٹر کریں",
+  "login": "لاگ ان",
+  "enterPin": "پن درج کریں",
+  "alreadyHaveShop": "پہلے سے دکان ہے؟ لاگ ان کریں",
+  "needToRegister": "ابھی دکان نہیں ہے؟ رجسٹر کریں",
+  "pinMismatch": "پن مماثل نہیں ہیں",
+  "invalidPin": "پن 4 ہندسوں کا ہونا چاہیے",
+  "loginFailed": "غلط پن"
+}

@@ -1,0 +1,18 @@
+{
+  "appName": "ASKS",
+  "registerShop": "Register Your Shop",
+  "shopName": "Shop Name",
+  "ownerName": "Owner Name",
+  "phone": "Phone Number",
+  "setPin": "Set a 4-digit PIN",
+  "confirmPin": "Confirm PIN",
+  "language": "Language",
+  "register": "Register",
+  "login": "Login",
+  "enterPin": "Enter PIN",
+  "alreadyHaveShop": "Already have a shop? Login",
+  "needToRegister": "Don't have a shop yet? Register",
+  "pinMismatch": "PINs do not match",
+  "invalidPin": "PIN must be 4 digits",
+  "loginFailed": "Incorrect PIN"
+}

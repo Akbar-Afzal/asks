@@ -1,0 +1,22 @@
+# Flutter
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+
+# NestJS
+backend/node_modules/
+backend/dist/
+
+# Secrets
+*.env
+*.env.local
+
+# Local database files
+database/*.sqlite
+database/*.db
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

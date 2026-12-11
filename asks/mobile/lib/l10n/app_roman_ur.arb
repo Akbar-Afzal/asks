@@ -1,0 +1,18 @@
+{
+  "appName": "ASKS",
+  "registerShop": "Apni Dukaan Register Karein",
+  "shopName": "Dukaan Ka Naam",
+  "ownerName": "Malik Ka Naam",
+  "phone": "Phone Number",
+  "setPin": "4 Ankon Ka PIN Set Karein",
+  "confirmPin": "PIN Confirm Karein",
+  "language": "Zaban",
+  "register": "Register Karein",
+  "login": "Login",
+  "enterPin": "PIN Likhein",
+  "alreadyHaveShop": "Pehle se dukaan hai? Login karein",
+  "needToRegister": "Abhi dukaan nahi hai? Register karein",
+  "pinMismatch": "PIN match nahi karte",
+  "invalidPin": "PIN 4 ankon ka hona chahiye",
+  "loginFailed": "Galat PIN"
+}
